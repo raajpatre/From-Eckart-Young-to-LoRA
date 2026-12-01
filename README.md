@@ -11,6 +11,11 @@ An accessible mathematics research paper connecting classical matrix approximati
 - **[Read or download the paper](research-paper.pdf)** — the complete manuscript, including the mathematical explanation, experiments, references and appendices.
 - **[Read or download the one-page visual summary](visual-summary.pdf)** — a quick introduction to the idea and key results.
 - **[View the summary as an image](visual-summary.png)** — convenient for sharing.
+- **[Explore the interactive Colab companion](explore-the-paper.ipynb)** — explanations, a rank slider, parameter comparisons and the paper's saved results. Everything is embedded in this one notebook.
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/raajpatre/From-Eckart-Young-to-LoRA/blob/main/explore-the-paper.ipynb)
+
+Open the notebook in Colab using the button above. Use a standard CPU runtime and choose **Runtime → Run all**. No source ZIP, model download or training setup is needed. The included default graphs can also be browsed without running it.
 
 ## Main finding
 
