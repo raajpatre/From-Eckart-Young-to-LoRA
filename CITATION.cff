@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying research manuscript."
+title: "From Eckart–Young to LoRA: Low-rank approximation and adaptation on BERT-Tiny"
+authors:
+  - family-names: Patre
+    given-names: Raaj
+    affiliation: "Newton School of Technology (S-VYASA)"
+    email: "2102508785@svyasa-sas.edu.in"
+  - family-names: Adhikary
+    given-names: Rachana
+    affiliation: "Newton School of Technology (S-VYASA)"
+    email: "2102508786@svyasa-sas.edu.in"
+abstract: "Research manuscript connecting low-rank matrix approximation and LoRA, with an exploratory BERT-Tiny/SST-2 study of representation and training."
